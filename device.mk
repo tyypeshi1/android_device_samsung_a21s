@@ -25,4 +25,4 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
 # Remove Unwanted Packages
 PRODUCT_PACKAGES += \
-    RemovePackages
+    DerpFestRemovePackages
