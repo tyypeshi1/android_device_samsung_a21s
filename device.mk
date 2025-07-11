@@ -22,7 +22,3 @@ $(call inherit-product, vendor/samsung/a21s/a21s-vendor.mk)
 
 # Setup dalvik vm configs
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
-
-# Remove Unwanted Packages
-PRODUCT_PACKAGES += \
-    DerpFestRemovePackages
