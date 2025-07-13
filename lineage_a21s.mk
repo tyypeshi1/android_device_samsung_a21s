@@ -31,7 +31,7 @@ TARGET_SCREEN_WIDTH := 720
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 EVO_BUILD_TYPE := Unofficial
-TARGET_USES_MINI_GAPPS := true
+WITH_GMS := false
 
 ## Device identifier, this must come after all inclusions
 PRODUCT_DEVICE := a21s
